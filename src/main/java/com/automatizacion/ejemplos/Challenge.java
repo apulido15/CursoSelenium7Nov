@@ -1,6 +1,6 @@
 package com.automatizacion.ejemplos;
 
-public class Reto {
+public class Challenge {
     /***
      * Reto: El comprador selectivo en SauceDemo
      * Vas a automatizar una tienda online real de pruebas para comprar únicamente los productos que cumplan con un presupuesto específico.

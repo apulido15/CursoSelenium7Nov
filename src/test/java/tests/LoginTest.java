@@ -32,13 +32,4 @@ public class LoginTest extends BaseTest {
         loginPage.enterPassword("secret_sauce");
         loginPage.clickButtonLogin();
     }
-
-    @Test
-    public void liginExitoso3(){
-        Logger.getAnonymousLogger().info("");
-        LoginPage loginPage = new LoginPage(driver);
-        loginPage.enterUsername("standard_user");
-        loginPage.enterPassword("secret_sauce");
-        loginPage.clickButtonLogin();
-    }
 }
